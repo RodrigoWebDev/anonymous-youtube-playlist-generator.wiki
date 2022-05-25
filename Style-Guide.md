@@ -1,0 +1,1 @@
+For the CSS we use [tailwind](https://tailwindcss.com/) and the [tailwind-elements](https://tailwind-elements.com/) so if you need to use some utilities like flex box, please use the tailwind classes or if you need some CSS component like a red button the tailwind-elements already has a [button like this](https://tailwind-elements.com/docs/standard/components/buttons/)
