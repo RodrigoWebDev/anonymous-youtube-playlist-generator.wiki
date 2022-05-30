@@ -1,6 +1,6 @@
 - Read the [style guide](https://github.com/RodrigoWebDev/anonymous-youtube-playlist-generator/wiki/Style-Guide)
 - Run the `npm run format-code` (In the future this will be not necessary, see [this issue](https://github.com/RodrigoWebDev/anonymous-youtube-playlist-generator/issues/30) for more information)
-- If the last command returned errors and warnings, please fix them
+- If the last command returned errors or warnings, please fix them
 - After open a PR, [link it in the issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue)
 - Join us on [Discord](https://discord.gg/GKJzVTce) for any questions or suggestions
 - And thank you very much for contributing!
