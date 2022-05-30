@@ -1,4 +1,6 @@
-- Read the [style guide](https://github.com/RodrigoWebDev/anonymous-youtube-playlist-generator/wiki/Style-Guide)
+- Make sure to read:
+  - [Style guide](https://github.com/RodrigoWebDev/anonymous-youtube-playlist-generator/wiki/Style-Guide) 
+  - [Rules to create a React component](https://github.com/RodrigoWebDev/anonymous-youtube-playlist-generator/wiki/Rules-to-create-a-React-component)
 - Run the `npm run format-code` (In the future this will be not necessary, see [this issue](https://github.com/RodrigoWebDev/anonymous-youtube-playlist-generator/issues/30) for more information)
 - If the last command returned errors or warnings, please fix them
 - After open a PR, [link it in the issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue)
