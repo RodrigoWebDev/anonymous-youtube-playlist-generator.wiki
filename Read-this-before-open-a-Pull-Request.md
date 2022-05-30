@@ -3,4 +3,3 @@
 - After open a PR, [link it in the issue](https://docs.github.com/en/issues/tracking-your-work-with-issues/linking-a-pull-request-to-an-issue)
 - Join us on [Discord](https://discord.gg/GKJzVTce) for any questions or suggestions
 - And thank you very much for contributing!
-- **DON'T FORGET TO REPLACE THIS WITH YOUR DESCRIPTION**
